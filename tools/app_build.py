@@ -17,6 +17,7 @@ APP_DECKS = {
     "deck-econ-essaybank.html": "econ-essay-bank.html",
     "deck-maths-p4.html": "maths-p4.html",
     "deck-maths-pulley.html": "maths-pulley.html",
+    "deck-maths-s1-pc.html": "maths-s1-pc.html",
     "deck-phys-defs.html": "phys-defs.html",
     "deck-phys-graphs.html": "phys-graphs.html",
     "deck-phys-deformation.html": "phys-deformation.html",
