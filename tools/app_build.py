@@ -15,6 +15,7 @@ DECKS = {  # published artifact URL -> local file in the app
 # decks that live only in the app (no separate artifact): built file -> local file; the hub links to the local file directly
 APP_DECKS = {
     "deck-econ-essaybank.html": "econ-essay-bank.html",
+    "deck-econ-ch3.html": "econ-ch3.html",
     "deck-maths-pulley.html": "maths-pulley.html",
     "deck-maths-m1-forces.html": "maths-m1-forces.html",
     "deck-maths-m1-kinematics.html": "maths-m1-kinematics.html",

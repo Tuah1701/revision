@@ -31,6 +31,8 @@ if __name__ == "__main__":
     essay.write()
     import essaybank
     essaybank.write()
+    import gov_micro
+    gov_micro.write()
     try:
         import price
         price.write(SCRATCH, js_array)
