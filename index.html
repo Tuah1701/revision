@@ -53,6 +53,11 @@ a.tile .k{font:700 11px/1 var(--f-mono);letter-spacing:.07em;text-transform:uppe
 a.tile b{font:800 19px/1.15 var(--f-disp);text-wrap:balance}
 a.tile span.d{font-size:14.5px;color:var(--muted);line-height:1.35}
 a.tile .big{position:absolute;right:12px;top:10px;font:800 30px/1 var(--f-disp);color:var(--c);opacity:.9}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:4px;margin-bottom:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.tabs button{all:unset;cursor:pointer;text-align:center;min-height:40px;display:grid;place-items:center;padding:0 4px;border-radius:10px;font:700 14px/1.1 var(--f-body);color:var(--muted)}
+.tabs button[aria-selected="true"]{background:var(--c);color:var(--bg)}
+.tabs button:focus-visible{outline:2px solid var(--c);outline-offset:1px}
+.tabs .n{font:600 11px var(--f-mono);opacity:.75;margin-left:4px}
 .empty{border:1px dashed var(--line);border-radius:16px;padding:14px;color:var(--muted);font-size:15px}
 .empty code{font:600 14px var(--f-mono);color:var(--c);background:var(--surface2);padding:2px 6px;border-radius:6px}
 details{margin-top:10px}
@@ -106,10 +111,28 @@ summary{cursor:pointer;font:600 13px/1.4 var(--f-mono);letter-spacing:.04em;colo
 
   <section style="--c:var(--maths)">
     <div class="sh"><h2>Mathematics</h2><span class="code">9709</span></div>
-    <div class="grid">
-      <a class="tile" href="maths-p4.html"><span class="big">P4</span><span class="k">Deck · Paper 4</span><b>Mechanics</b><span class="d">Forces, kinematics, Newton, momentum, energy &amp; power · 35 cards · 12 worked examples</span></a>
-      <a class="tile" href="maths-pulley.html"><span class="big">R</span><span class="k">Deck · Paper 4</span><b>Force on a pulley</b><span class="d">R = 2T cos(θ/2) · vertical, table, incline, wedge · 15 cards · 3 worked examples · 4 practice Qs</span></a>
-      <a class="tile" href="maths-s1-pc.html"><span class="big">S1</span><span class="k">Deck · Paper 5</span><b>Permutations &amp; combinations</b><span class="d">Repeats, together / apart, committees, at least, groups, probability · 18 cards · 3 worked examples · 6 practice Qs</span></a>
+    <div class="tabs" role="tablist" aria-label="Maths papers" data-tabs="maths">
+      <button type="button" role="tab" id="t-p1" aria-controls="p-p1" data-tab="p1">Pure 1</button>
+      <button type="button" role="tab" id="t-p3" aria-controls="p-p3" data-tab="p3">Pure 3</button>
+      <button type="button" role="tab" id="t-m1" aria-controls="p-m1" data-tab="m1">Mechanics</button>
+      <button type="button" role="tab" id="t-s1" aria-controls="p-s1" data-tab="s1">Statistics</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p-p1" aria-labelledby="t-p1" data-panel="p1">
+      <div class="empty">No Pure 1 decks yet. Try <code>/deck p1 quadratics</code></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-p3" aria-labelledby="t-p3" data-panel="p3">
+      <div class="empty">No Pure 3 decks yet. Try <code>/deck p3 vectors</code></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-m1" aria-labelledby="t-m1" data-panel="m1">
+      <div class="grid">
+        <a class="tile" href="maths-p4.html"><span class="big">P4</span><span class="k">Deck · Paper 4</span><b>Mechanics</b><span class="d">Forces, kinematics, Newton, momentum, energy &amp; power · 35 cards · 12 worked examples</span></a>
+        <a class="tile" href="maths-pulley.html"><span class="big">R</span><span class="k">Deck · Paper 4</span><b>Force on a pulley</b><span class="d">R = 2T cos(θ/2) · vertical, table, incline, wedge · 15 cards · 3 worked examples · 4 practice Qs</span></a>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-s1" aria-labelledby="t-s1" data-panel="s1">
+      <div class="grid">
+        <a class="tile" href="maths-s1-pc.html"><span class="big">S1</span><span class="k">Deck · Paper 5</span><b>Permutations &amp; combinations</b><span class="d">Repeats, together / apart, committees, at least, groups, probability · 18 cards · 3 worked examples · 6 practice Qs</span></a>
+      </div>
     </div>
   </section>
 
@@ -121,7 +144,7 @@ summary{cursor:pointer;font:600 13px/1.4 var(--f-mono);letter-spacing:.04em;colo
   <section style="--c:var(--tool)">
     <div class="sh"><h2>Tools</h2><span class="code">ALL</span></div>
     <div class="grid">
-      <a class="tile" href="timer.html"><span class="k">Timer</span><b>Exam Timer</b><span class="d">Timed past-paper sessions · works offline</span></a>
+      <a class="tile" href="https://claude.ai/code/artifact/f3cef93e-1ff7-49d0-8358-6c072def1db6" target="_blank" rel="noopener"><span class="k">Timer</span><b>Exam Timer</b><span class="d">Timed past-paper sessions</span></a>
       <a class="tile" href="https://claude.ai/code/artifact/e4c967e9-431d-404d-9a23-eebf5a092783" target="_blank" rel="noopener"><span class="k">Tracker</span><b>Practice Tracker</b><span class="d">Wrong questions by topic and difficulty</span></a>
     </div>
   </section>
@@ -131,6 +154,23 @@ summary{cursor:pointer;font:600 13px/1.4 var(--f-mono);letter-spacing:.04em;colo
 try{t=localStorage.getItem(k)}catch(e){}
 r.setAttribute('data-theme',t||'dark');
 document.getElementById('themeBtn').addEventListener('click',function(){var n=r.getAttribute('data-theme')==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem(k,n)}catch(e){}});})();
+</script>
+<script>
+/* Maths paper tabs: remembers the last tab; each tab shows how many decks it holds */
+(function(){var k='revision-hub:maths-tab';
+document.querySelectorAll('[data-tabs]').forEach(function(bar){
+  var sec=bar.closest('section'),btns=[].slice.call(bar.querySelectorAll('[role=tab]'));
+  btns.forEach(function(b){var n=sec.querySelectorAll('[data-panel="'+b.dataset.tab+'"] a.tile').length;
+    if(n){var s=document.createElement('span');s.className='n';s.textContent=n;b.appendChild(s);}});
+  function show(id,focus){btns.forEach(function(b){var on=b.dataset.tab===id;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;
+      sec.querySelector('[data-panel="'+b.dataset.tab+'"]').hidden=!on;if(on&&focus)b.focus();});
+    try{localStorage.setItem(k,id)}catch(e){}}
+  var start=null;try{start=localStorage.getItem(k)}catch(e){}
+  if(!btns.some(function(b){return b.dataset.tab===start}))start=(btns.find(function(b){return b.querySelector('.n')})||btns[0]).dataset.tab;
+  show(start);
+  btns.forEach(function(b,i){b.addEventListener('click',function(){show(b.dataset.tab)});
+    b.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();show(btns[(i+d+btns.length)%btns.length].dataset.tab,true);}});});
+});})();
 </script>
 
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(r){document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')r.update().catch(function(){});});}).catch(function(){});var had=!!navigator.serviceWorker.controller,done=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(had&&!done){done=true;location.reload();}});}</script>
