@@ -450,6 +450,8 @@ DECKS = [
 def write():
     for fn, out, meta in DECKS:
         cards, F, Q = fn()
+        tech = next(c for c in M.build() if c["id"] == "tech")  # whole-paper exam technique, kept from the old P4 deck
+        cards.insert(next(i for i, c in enumerate(cards) if c["id"] == "pr"), tech)
         topic = meta["bar"]
         for c in cards:  # one contents group for the topic's own concept + example cards
             if c["group"] not in ("Start", "Exam", "Practice", "Summary"):
