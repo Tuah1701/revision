@@ -1,7 +1,7 @@
 // Pages (HTML): network first, so new decks show as soon as you're online; cached copy when offline.
 // Everything else (maths renderer, icons, fonts): cache first.
-const CACHE = 'revision-cb1ac86918';
-const FILES = ["./", "econ-ch1.html", "econ-ch2.html", "econ-ch3.html", "econ-essay-bank.html", "econ-essays.html", "icon-180.png", "icon-192.png", "icon-512.png", "index.html", "manifest.webmanifest", "mathjax/tex-svg.js", "maths-m1-energy.html", "maths-m1-forces.html", "maths-m1-kinematics.html", "maths-m1-momentum.html", "maths-m1-newton.html", "maths-p3-core.html", "maths-pulley.html", "maths-s1-pc.html", "phys-ch1.html", "phys-ch2.html", "phys-ch3.html", "phys-ch4.html", "phys-ch5.html", "phys-deformation.html", "phys-defs.html", "phys-graphs.html", "timer.html"];
+const CACHE = 'revision-fe0025330c';
+const FILES = ["./", "econ-ch1.html", "econ-ch2.html", "econ-ch3.html", "econ-essay-bank.html", "econ-essays.html", "icon-180.png", "icon-192.png", "icon-512.png", "index.html", "manifest.webmanifest", "mathjax/tex-svg.js", "maths-m1-energy.html", "maths-m1-forces.html", "maths-m1-kinematics.html", "maths-m1-momentum.html", "maths-m1-newton.html", "maths-p1.html", "maths-p3-core.html", "maths-pulley.html", "maths-s1-pc.html", "phys-ch1.html", "phys-ch2.html", "phys-ch3.html", "phys-ch4.html", "phys-ch5.html", "phys-deformation.html", "phys-defs.html", "phys-graphs.html", "timer.html"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, {cache: 'reload'})))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 const keep = (req, res) => { if (res.ok || res.type === 'opaque') { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); } return res; };

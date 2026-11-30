@@ -23,6 +23,7 @@ APP_DECKS = {
     "deck-maths-m1-momentum.html": "maths-m1-momentum.html",
     "deck-maths-m1-energy.html": "maths-m1-energy.html",
     "deck-maths-s1-pc.html": "maths-s1-pc.html",
+    "deck-maths-p1.html": "maths-p1.html",
     "deck-maths-p3-core.html": "maths-p3-core.html",
     "deck-phys-defs.html": "phys-defs.html",
     "deck-phys-graphs.html": "phys-graphs.html",
