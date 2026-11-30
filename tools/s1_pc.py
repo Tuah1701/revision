@@ -17,7 +17,7 @@ def build():
 <p class="cover-k">\(^nC_r\)</p>
 <h1>Permutations &amp; combinations</h1>
 <p class="lede">Counting arrangements and selections: repeated letters, together / not together, restricted positions, committees, "at least", splitting into groups, and probability by counting.</p>
-<div class="stat"><div><b>10</b>idea cards</div><div><b>3</b>worked examples</div><div><b>6</b>practice Qs</div></div>
+<div class="stat"><div><b>11</b>idea cards</div><div><b>3</b>worked examples</div><div><b>8</b>practice Qs</div></div>
 <p><a href="index.html">Open Revision Hub</a></p>
 <div class="swipehint">Swipe or use the arrows · tap ☰ for contents</div>""", sec="Start"))
 
@@ -86,6 +86,20 @@ def build():
 </table></div>
 <p>Total \(= 160\)</p>
 <div class="note tip"><b>Rule</b>When two restrictions share an item, split into cases on the shared item.</div>""", sec=A))
+
+    C.append(card("rows", A, "Seating in rows", "Concept", r"""
+<h2>Two rows: place the restricted people first</h2>
+<p>The syllabus includes seating in two or more rows (not circles). Treat every seat as a distinct position.</p>
+<p><b>Example:</b> 8 people, front row of 4 and back row of 4.</p>
+<div class="tw"><table>
+<tr><th>Restriction</th><th>Count</th></tr>
+<tr><td class="k">None</td><td>\(8! = 40\,320\)</td></tr>
+<tr><td class="k">Ali and Bo both in the front row</td><td>\(^4P_2 \times 6! = 12 \times 720 = 8640\)</td></tr>
+<tr><td class="k">Ali and Bo in the same row</td><td>\(2 \times {}^4P_2 \times 6! = 17\,280\)</td></tr>
+<tr><td class="k">Ali and Bo next to each other in a row</td><td>2 rows × 3 adjacent pairs × 2 orders × \(6!\) \(= 8640\)</td></tr>
+</table></div>
+<p>P(same row) \(= \frac{17\,280}{40\,320} = \frac{3}{7}\). Check: once Ali sits, 3 of the 7 remaining seats are in his row ✓</p>
+<div class="note trap"><b>Adjacent means same row</b>Unless the question says so, front and back seats are not "next to" each other.</div>""", sec=A))
 
     S = "Selections"
     C.append(card("ncr", S, "ⁿCᵣ and committees", "Concept", r"""
@@ -204,7 +218,13 @@ def build():
 <div class="ans"><b>Answer</b>\(\dfrac{^{10}C_4 \times {}^6C_3 \times {}^3C_3}{2!} = \dfrac{210 \times 20}{2} = 2100\) (divide by 2! for the two equal groups).</div></div>
 <div class="pq"><div class="qh"><span>Q6 · Probability</span><span class="mk">[4]</span></div>
 <p class="qt">A bag has 5 red, 4 blue and 3 green balls, all different sizes. 4 balls are chosen at random. Find the probability that at least one of each colour is chosen.</p>
-<div class="ans"><b>Answer</b>Cases 2R1B1G: \(10 \times 4 \times 3 = 120\); 1R2B1G: \(5 \times 6 \times 3 = 90\); 1R1B2G: \(5 \times 4 \times 3 = 60\). Total 270. \(P = \dfrac{270}{^{12}C_4} = \dfrac{270}{495} = \dfrac{6}{11}\).</div></div>""", sec="Practice"))
+<div class="ans"><b>Answer</b>Cases 2R1B1G: \(10 \times 4 \times 3 = 120\); 1R2B1G: \(5 \times 6 \times 3 = 90\); 1R1B2G: \(5 \times 4 \times 3 = 60\). Total 270. \(P = \dfrac{270}{^{12}C_4} = \dfrac{270}{495} = \dfrac{6}{11}\).</div></div>
+<div class="pq"><div class="qh"><span>Q7 · NEEDLESS</span><span class="mk">[4]</span></div>
+<p class="qt">(a) How many arrangements of the letters of NEEDLESS are there? (b) In how many are the three Es together? (c) In how many do the two Ss not stand next to each other?</p>
+<div class="ans"><b>Answer</b>(a) E×3, S×2: \(\dfrac{8!}{3!\,2!} = 3360\). (b) EEE + N, D, L, S, S = 6 items: \(\dfrac{6!}{2!} = 360\). (c) SS together: \(\dfrac{7!}{3!} = 840\); not together \(= 3360 - 840 = 2520\).</div></div>
+<div class="pq"><div class="qh"><span>Q8 · Two rows</span><span class="mk">[3]</span></div>
+<p class="qt">10 people sit in two rows of 5. Find the number of arrangements in which two friends sit next to each other in the same row.</p>
+<div class="ans"><b>Answer</b>2 rows × 4 adjacent pairs × 2 orders × \(8! = 16 \times 40\,320 = 645\,120\).</div></div>""", sec="Practice"))
 
     C.append(card("sheet", "Summary", "Formula card", "Summary", r"""
 <h2>Everything on one card</h2>
@@ -217,6 +237,7 @@ def build():
 <tr><td class="k">Not together</td><td>gaps, or Total − Together</td></tr>
 <tr><td class="k">Choose \(r\) of \(n\)</td><td>\(^nC_r = \frac{n!}{r!(n-r)!}\)</td></tr>
 <tr><td class="k">At least</td><td>list cases and add, or complement</td></tr>
+<tr><td class="k">Rows</td><td>each seat distinct; place restricted people first</td></tr>
 <tr><td class="k">Equal unlabelled groups</td><td>÷ (number of equal groups)!</td></tr>
 </table></div>
 <div class="note tip"><b>Before you write a number</b>Arrange or select? Every case listed? Repeats divided? Groups labelled?</div>""", sec="Summary"))
@@ -236,6 +257,8 @@ FLASH = [
     ["P&C", "Splitting 9 people into three groups of 3?", "⁹C₃ × ⁶C₃ × ³C₃ ÷ 3! = 280."],
     ["P&C", "When don't you divide equal groups?", "When the groups are labelled (Table X / Table Y)."],
     ["P&C", "Arrangements of PARALLEL?", "8! / (2! 3!) = 3360."],
+    ["P&C", "Seating in two rows of 4: Ali and Bo in the same row?", "2 × ⁴P₂ × 6! = 17280 (probability 3/7)."],
+    ["P&C", "Arrangements of NEEDLESS?", "8!/(3! 2!) = 3360."],
     ["P&C", "Probability by counting?", "Favourable ÷ total, both counted the same way."],
 ]
 
