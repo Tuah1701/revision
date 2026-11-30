@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
 </head><body>
-<title>Permutations &amp; Combinations Deck</title>
+<title>Permutations &amp; combinations Deck</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -225,17 +225,18 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 <script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]},svg:{fontCache:"global"},options:{enableMenu:false}};</script><script src="mathjax/tex-svg.js"></script>
 <header class="top">
   <a class="ib" href="index.html" aria-label="Revision Hub"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5"/></svg></a><button class="ib" id="tocBtn" type="button" aria-label="Contents"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
-  <div class="ttl"><b>Statistics · Permutations &amp; combinations</b><small>9709 · Paper 5 · S1</small></div>
+  <div class="ttl"><b>Permutations &amp; combinations</b><small>9709 · Paper 5 · Ch 2</small></div>
   <button class="mode" id="fcBtn" type="button">Cards<span class="lg"> · 15</span></button>
   <button class="mode" id="qBtn" type="button">Quiz<span class="lg"> · 6</span></button>
   <button class="ib" id="themeBtn" type="button" aria-label="Switch light or dark"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg></button>
 </header>
 <main class="track" id="track"><section class="card" data-id="cover" data-group="Start" data-title="Permutations &amp; combinations" data-kind="Cover"><div class="ci"><div class="ch"><span class="sec">Start</span><span class="kind">Cover</span></div>
-<p class="sec" style="margin:0">CAIE 9709 · AS Level · Paper 5 · Probability &amp; Statistics 1</p>
-<p class="cover-k">\(^nC_r\)</p>
+<p class="sec" style="margin:0">CAIE 9709 · Paper 5 · Probability &amp; Statistics 1</p>
+<p class="cover-k">Ch 2</p>
 <h1>Permutations &amp; combinations</h1>
 <p class="lede">Counting arrangements and selections: repeated letters, together / not together, restricted positions, committees, "at least", splitting into groups, and probability by counting.</p>
-<div class="stat"><div><b>11</b>idea cards</div><div><b>3</b>worked examples</div><div><b>8</b>practice Qs</div></div>
+<div class="stat"><div><b>11</b>concept cards</div><div><b>3</b>worked examples</div><div><b>8</b>practice Qs</div></div>
+<div class="chain"><span>Arrangements</span><span>Selections</span><span>Probability</span></div>
 <p><a href="index.html">Open Revision Hub</a></p>
 <div class="swipehint">Swipe or use the arrows · tap ☰ for contents</div></div></section><section class="card" data-id="decide" data-group="Start" data-title="Arrange or select?" data-kind="Overview"><div class="ci"><div class="ch"><span class="sec">Start</span><span class="kind">Overview</span></div>
 <h2>First question: does order matter?</h2>
@@ -344,8 +345,8 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 <p>Cs together: CC + O, O, O, N, E, D = 7 items, O×3: \(\frac{7!}{3!} = 840\)</p>
 <p>Cs and Os together: CC + OOO + N, E, D = 5 items: \(5! = 120\)</p>
 <p>\(P = \frac{120}{840} = \frac{1}{7}\)</p>
-<div class="note tip"><b>Answer format</b>Exact fraction or 3 s.f.</div></div></section><section class="card" data-id="we1" data-group="Worked examples" data-title="Example 1: PARALLEL" data-kind="Worked example"><div class="ci"><div class="ch"><span class="sec">Worked examples</span><span class="kind">Worked example</span></div>
-<h2>Example 1 · Letters of PARALLEL</h2>
+<div class="note tip"><b>Answer format</b>Exact fraction or 3 s.f.</div></div></section><section class="card" data-id="we1" data-group="Worked examples" data-title="PARALLEL" data-kind="Worked example"><div class="ci"><div class="ch"><span class="sec">Worked example 1</span><span class="kind">Worked example</span></div>
+<h2>Letters of PARALLEL</h2>
 <p><b>Q:</b> (a) How many arrangements of the 8 letters of PARALLEL are there? (b) In how many are the three Ls together? (c) In how many are the two As not next to each other?</p>
 <ol class="steps">
 <li><span class="tag">B1</span> (a) A×2, L×3: \(\dfrac{8!}{2!\,3!} = 3360\)</li>
@@ -354,8 +355,8 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 <li><span class="tag">M1</span> (c) Arrange the other 6 letters P, R, L, L, L, E: \(\dfrac{6!}{3!} = 120\)</li>
 <li><span class="tag">M1</span> 7 gaps, choose 2 for the identical As: \(^7C_2 = 21\)</li>
 <li><span class="tag">A1</span> \(120 \times 21 = 2520\). Check: \(3360 - \dfrac{7!}{3!} = 3360 - 840 = 2520\) ✓</li>
-</ol></div></section><section class="card" data-id="we2" data-group="Worked examples" data-title="Example 2: committee" data-kind="Worked example"><div class="ci"><div class="ch"><span class="sec">Worked examples</span><span class="kind">Worked example</span></div>
-<h2>Example 2 · At least 3 women</h2>
+</ol></div></section><section class="card" data-id="we2" data-group="Worked examples" data-title="Committee" data-kind="Worked example"><div class="ci"><div class="ch"><span class="sec">Worked example 2</span><span class="kind">Worked example</span></div>
+<h2>At least 3 women</h2>
 <p><b>Q:</b> A committee of 5 is chosen from 6 men and 4 women. How many committees contain at least 3 women?</p>
 <ol class="steps">
 <li><b>Cases:</b> 3W 2M, 4W 1M (5W impossible: only 4 women)</li>
@@ -364,8 +365,8 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 <li><span class="tag">M1</span> Add the cases</li>
 <li><span class="tag">A1</span> \(60 + 6 = 66\)</li>
 </ol>
-<div class="note trap"><b>Where marks go</b>"At least 3 women" with \(^4C_3 \times {}^7C_2\) (one woman then anyone) double-counts committees with 4 women. Always use separate cases.</div></div></section><section class="card" data-id="we3" data-group="Worked examples" data-title="Example 3: probability" data-kind="Worked example"><div class="ci"><div class="ch"><span class="sec">Worked examples</span><span class="kind">Worked example</span></div>
-<h2>Example 3 · Not next to each other</h2>
+<div class="note trap"><b>Where marks go</b>"At least 3 women" with \(^4C_3 \times {}^7C_2\) (one woman then anyone) double-counts committees with 4 women. Always use separate cases.</div></div></section><section class="card" data-id="we3" data-group="Worked examples" data-title="Probability" data-kind="Worked example"><div class="ci"><div class="ch"><span class="sec">Worked example 3</span><span class="kind">Worked example</span></div>
+<h2>Not next to each other</h2>
 <p><b>Q:</b> 7 people, including Ali and Bo, stand in a line in random order. Find the probability that Ali and Bo are not next to each other.</p>
 <ol class="steps">
 <li><span class="tag">B1</span> Total arrangements: \(7! = 5040\)</li>
@@ -373,7 +374,7 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 <li><span class="tag">M1</span> Not together: \(5040 - 1440 = 3600\)</li>
 <li><span class="tag">A1</span> \(P = \dfrac{3600}{5040} = \dfrac{5}{7}\)</li>
 </ol>
-<div class="note link"><b>Check</b>P(together) \(= \frac{1440}{5040} = \frac{2}{7}\), and \(\frac{2}{7} + \frac{5}{7} = 1\) ✓</div></div></section><section class="card" data-id="traps" data-group="Mistakes" data-title="Common mistakes" data-kind="Concept"><div class="ci"><div class="ch"><span class="sec">Mistakes</span><span class="kind">Concept</span></div>
+<div class="note link"><b>Check</b>P(together) \(= \frac{1440}{5040} = \frac{2}{7}\), and \(\frac{2}{7} + \frac{5}{7} = 1\) ✓</div></div></section><section class="card" data-id="traps" data-group="Exam" data-title="Common mistakes" data-kind="Mistakes"><div class="ci"><div class="ch"><span class="sec">Exam</span><span class="kind">Mistakes</span></div>
 <h2>Where P&amp;C marks are lost</h2>
 <div class="note trap"><b>Factorials on a selection</b>Selections use \(^nC_r\) only. No \(\times r!\).</div>
 <div class="note trap"><b>Missed case in "at least"</b>List every case first, including the "all from one group" case.</div>
@@ -381,7 +382,8 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 <div class="note trap"><b>Forgetting to divide repeats</b>Every repeated letter needs its \(p!\) on the bottom, including after restrictions.</div>
 <div class="note trap"><b>Block not arranged inside</b>Distinct people in a block: \(\times\) (block size)!. Identical letters: \(\times 1\).</div>
 <div class="note trap"><b>Equal groups not divided</b>Unlabelled equal-sized groups: divide by (number of equal groups)!.</div></div></section><section class="card" data-id="pr" data-group="Practice" data-title="Practice questions" data-kind="Practice"><div class="ci"><div class="ch"><span class="sec">Practice</span><span class="kind">Practice</span></div>
-<h2>Practice · Permutations &amp; combinations</h2>
+<h2>Practice questions · Permutations & combinations</h2>
+<button class="btn" type="button" data-revealall>Reveal all answers</button>
 <div class="pq"><div class="qh"><span>Q1 · Repeated letters</span><span class="mk">[3]</span></div>
 <p class="qt">(a) Find the number of arrangements of the 9 letters of REFERENCE. (b) How many of these begin and end with E?</p>
 <div class="ans"><b>Answer</b>(a) R×2, E×4: \(\dfrac{9!}{2!\,4!} = 7560\). (b) Middle 7: R×2, E×2, F, N, C: \(\dfrac{7!}{2!\,2!} = 1260\).</div></div>
@@ -405,7 +407,7 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 <div class="ans"><b>Answer</b>(a) E×3, S×2: \(\dfrac{8!}{3!\,2!} = 3360\). (b) EEE + N, D, L, S, S = 6 items: \(\dfrac{6!}{2!} = 360\). (c) SS together: \(\dfrac{7!}{3!} = 840\); not together \(= 3360 - 840 = 2520\).</div></div>
 <div class="pq"><div class="qh"><span>Q8 · Two rows</span><span class="mk">[3]</span></div>
 <p class="qt">10 people sit in two rows of 5. Find the number of arrangements in which two friends sit next to each other in the same row.</p>
-<div class="ans"><b>Answer</b>2 rows × 4 adjacent pairs × 2 orders × \(8! = 16 \times 40\,320 = 645\,120\).</div></div></div></section><section class="card" data-id="sheet" data-group="Summary" data-title="Formula card" data-kind="Summary"><div class="ci"><div class="ch"><span class="sec">Summary</span><span class="kind">Summary</span></div>
+<div class="ans"><b>Answer</b>2 rows × 4 adjacent pairs × 2 orders × \(8! = 16 \times 40\,320 = 645\,120\).</div></div></div></section><section class="card" data-id="sheet" data-group="Summary" data-title="Summary card" data-kind="Summary"><div class="ci"><div class="ch"><span class="sec">Summary</span><span class="kind">Summary</span></div>
 <h2>Everything on one card</h2>
 <div class="tw"><table>
 <tr><th>Situation</th><th>Count</th></tr>
@@ -446,13 +448,14 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
   </div></div>
 </div>
 <div class="sheet" id="qSheet" hidden>
-  <header class="top"><div class="ttl"><b>P&amp;C quiz</b><small>Pick an answer to see the explanation</small></div>
+  <header class="top"><div class="ttl"><b>Topic quiz</b><small>Pick an answer to see the explanation</small></div>
   <button class="ib" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
   <div class="sbody"><div class="in">
     <div class="score"><span>Score <span class="num" id="qScore"></span></span><button class="btn" id="qReset" type="button">Reset</button></div>
     <div id="qList"></div>
   </div></div>
 </div>
+
 
 <div class="sheet" id="noteSheet" hidden>
   <header class="top">

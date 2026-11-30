@@ -329,7 +329,7 @@ def card(cid, group, title, kind, body, sec=None):
     return {"id": cid, "group": group, "title": title, "kind": kind, "body": body, "sec": sec}
 
 
-def render(meta, cards, flash, quiz, math=False):
+def render(meta, cards, flash, quiz, math=False, migrate=()):
     e = _h.escape
     secs = []
     for c in cards:
@@ -338,6 +338,12 @@ def render(meta, cards, flash, quiz, math=False):
             f'<div class="ci"><div class="ch"><span class="sec">{c["sec"]}</span><span class="kind">{e(c["kind"])}</span></div>'
             f'{c["body"]}</div></section>')
     data = json.dumps({"key": meta["key"], "flash": flash, "quiz": quiz}, ensure_ascii=False)
+    # copy handwritten working saved under an old deck/card id to its new home (never overwrites)
+    mig = ""
+    if migrate:
+        mig = ("<script>(function(){var M=" + json.dumps(list(migrate)) + ";M.forEach(function(m){try{"
+               "if(localStorage.getItem(m[1])===null){var v=localStorage.getItem(m[0]);if(v!==null)localStorage.setItem(m[1],v);}"
+               "}catch(e){}});})();</script>")
     mj = ""
     if math:
         mj = ('<script>window.MathJax={tex:{inlineMath:[["\\\\(","\\\\)"]]},svg:{fontCache:"global"},options:{enableMenu:false}};</script>'
@@ -393,6 +399,7 @@ def render(meta, cards, flash, quiz, math=False):
     <div id="qList"></div>
   </div></div>
 </div>
+{mig}
 {notes_ui.HTML}
 <script>var DECK={data};</script>
 <script>{JS}</script>

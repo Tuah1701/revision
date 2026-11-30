@@ -7,37 +7,13 @@ from PIL import Image, ImageDraw
 SRC = pathlib.Path(__file__).parent
 OUT = SRC / "revision-app"
 HUB_URL = "https://claude.ai/artifact/3MqyaRKgJG7ufb65fwrnoF"
-DECKS = {  # published artifact URL -> local file in the app
-    "https://claude.ai/artifact/AC3snqSYwMhtcpnhAYTv98": ("deck-econ-ch1.html", "econ-ch1.html"),
-    "https://claude.ai/artifact/HdT6C7aKQLs4S4wVd3Pp4f": ("deck-econ-ch2.html", "econ-ch2.html"),
+DECKS = {  # published artifact URL -> local file in the app (decks the hub links to by artifact URL)
     "https://claude.ai/code/artifact/31acac57-ce47-4e2f-9fb6-be4a409e475c": ("deck-econ-essays.html", "econ-essays.html"),
 }
-# decks that live only in the app (no separate artifact): built file -> local file; the hub links to the local file directly
-APP_DECKS = {
-    "deck-econ-essaybank.html": "econ-essay-bank.html",
-    "deck-econ-ch3.html": "econ-ch3.html",
-    "deck-maths-pulley.html": "maths-pulley.html",
-    "deck-maths-m1-forces.html": "maths-m1-forces.html",
-    "deck-maths-m1-kinematics.html": "maths-m1-kinematics.html",
-    "deck-maths-m1-newton.html": "maths-m1-newton.html",
-    "deck-maths-m1-momentum.html": "maths-m1-momentum.html",
-    "deck-maths-m1-energy.html": "maths-m1-energy.html",
-    "deck-maths-s1-data.html": "maths-s1-data.html",
-    "deck-maths-s1-pc.html": "maths-s1-pc.html",
-    "deck-maths-s1-prob.html": "maths-s1-prob.html",
-    "deck-maths-s1-drv.html": "maths-s1-drv.html",
-    "deck-maths-s1-normal.html": "maths-s1-normal.html",
-    "deck-maths-p1.html": "maths-p1.html",
-    "deck-maths-p3-core.html": "maths-p3-core.html",
-    "deck-phys-defs.html": "phys-defs.html",
-    "deck-phys-graphs.html": "phys-graphs.html",
-    "deck-phys-deformation.html": "phys-deformation.html",
-    "deck-phys-ch1.html": "phys-ch1.html",
-    "deck-phys-ch2.html": "phys-ch2.html",
-    "deck-phys-ch3.html": "phys-ch3.html",
-    "deck-phys-ch4.html": "phys-ch4.html",
-    "deck-phys-ch5.html": "phys-ch5.html",
-}
+# decks that live only in the app: built file -> local file; the hub links to the local file directly.
+# Topic decks come from catalog.py (data/decks.json); the essay bank is built by essaybank.py.
+APP_DECKS = {"deck-econ-essaybank.html": "econ-essay-bank.html",
+             **json.loads((SRC / "data/decks.json").read_text(encoding="utf8"))}
 
 TIMER = SRC / "data/timer-source.html"
 TIMER_URL = "https://claude.ai/code/artifact/f3cef93e-1ff7-49d0-8358-6c072def1db6"

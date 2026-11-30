@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
 </head><body>
-<title>Discrete Random Variables Deck</title>
+<title>Discrete random variables Deck</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -225,17 +225,18 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 <script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]},svg:{fontCache:"global"},options:{enableMenu:false}};</script><script src="mathjax/tex-svg.js"></script>
 <header class="top">
   <a class="ib" href="index.html" aria-label="Revision Hub"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5"/></svg></a><button class="ib" id="tocBtn" type="button" aria-label="Contents"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
-  <div class="ttl"><b>Statistics · Discrete random variables</b><small>9709 · Paper 5 · S1</small></div>
+  <div class="ttl"><b>Discrete random variables</b><small>9709 · Paper 5 · Ch 4</small></div>
   <button class="mode" id="fcBtn" type="button">Cards<span class="lg"> · 13</span></button>
   <button class="mode" id="qBtn" type="button">Quiz<span class="lg"> · 6</span></button>
   <button class="ib" id="themeBtn" type="button" aria-label="Switch light or dark"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg></button>
 </header>
 <main class="track" id="track"><section class="card" data-id="cover" data-group="Start" data-title="Discrete random variables" data-kind="Cover"><div class="ci"><div class="ch"><span class="sec">Start</span><span class="kind">Cover</span></div>
-<p class="sec" style="margin:0">CAIE 9709 · AS Level · Paper 5 · Probability &amp; Statistics 1 · Ch 4</p>
-<p class="cover-k">\(\mathrm{E}(X)\)</p>
+<p class="sec" style="margin:0">CAIE 9709 · Paper 5 · Probability &amp; Statistics 1</p>
+<p class="cover-k">Ch 4</p>
 <h1>Discrete random variables</h1>
 <p class="lede">Probability distribution tables, \(\mathrm{E}(X)\) and \(\mathrm{Var}(X)\), the binomial distribution \(\mathrm{B}(n, p)\) and the geometric distribution \(\mathrm{Geo}(p)\): when each applies and how to use them.</p>
-<div class="stat"><div><b>7</b>idea cards</div><div><b>3</b>worked examples</div><div><b>5</b>practice Qs</div></div>
+<div class="stat"><div><b>7</b>concept cards</div><div><b>3</b>worked examples</div><div><b>5</b>practice Qs</div></div>
+<div class="chain"><span>Tables</span><span>Binomial</span><span>Geometric</span></div>
 <p><a href="index.html">Open Revision Hub</a></p>
 <div class="swipehint">Swipe or use the arrows · tap ☰ for contents</div></div></section><section class="card" data-id="focus" data-group="Start" data-title="What the exam asks" data-kind="Overview"><div class="ci"><div class="ch"><span class="sec">Start</span><span class="kind">Overview</span></div>
 <h2>Exam focus (from your topical book)</h2>
@@ -306,8 +307,8 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 <tr><td class="k">Values</td><td>0, 1, …, \(n\)</td><td>1, 2, 3, …</td></tr>
 <tr><td class="k">Key words</td><td>"in 10 days", "out of 20"</td><td>"for the first time", "until"</td></tr>
 </table></div>
-<p><b>Second success on the 5th day</b> is neither: exactly 1 success in the first 4 (binomial) <b>then</b> a success: \(^4C_1\,p\,q^3 \times p\).</p></div></section><section class="card" data-id="we1" data-group="Worked examples" data-title="Example 1: three biased coins" data-kind="Worked example"><div class="ci"><div class="ch"><span class="sec">Worked examples</span><span class="kind">Worked example</span></div>
-<h2>Example 1 · Table, E(X), Var(X)</h2>
+<p><b>Second success on the 5th day</b> is neither: exactly 1 success in the first 4 (binomial) <b>then</b> a success: \(^4C_1\,p\,q^3 \times p\).</p></div></section><section class="card" data-id="we1" data-group="Worked examples" data-title="Three biased coins" data-kind="Worked example"><div class="ci"><div class="ch"><span class="sec">Worked example 1</span><span class="kind">Worked example</span></div>
+<h2>Table, E(X), Var(X)</h2>
 <p><b>Q:</b> Three coins have P(head) \(= \frac{1}{2}, \frac{1}{3}, \frac{1}{4}\). All are thrown; \(X\) = number of heads. (a) Draw up the distribution table. (b) Find \(\mathrm{E}(X)\) and \(\mathrm{Var}(X)\).</p>
 <ol class="steps">
 <li><span class="tag">B1</span> Values 0, 1, 2, 3. \(P(0) = \frac{1}{2}\cdot\frac{2}{3}\cdot\frac{3}{4} = \frac{1}{4}\), \(P(3) = \frac{1}{2}\cdot\frac{1}{3}\cdot\frac{1}{4} = \frac{1}{24}\)</li>
@@ -317,8 +318,8 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 <li><span class="tag">M1</span> \(\Sigma x^2p = \frac{11 + 24 + 9}{24} = \frac{44}{24}\); \(\mathrm{Var}(X) = \frac{44}{24} - \left(\frac{13}{12}\right)^2\)</li>
 <li><span class="tag">A1</span> \(\mathrm{Var}(X) = \frac{95}{144} = 0.660\)</li>
 </ol>
-<div class="note link"><b>Check</b>Not binomial (different \(p\)'s), but \(\mathrm{E}(X) = \frac{1}{2} + \frac{1}{3} + \frac{1}{4} = \frac{13}{12}\) ✓</div></div></section><section class="card" data-id="we2" data-group="Worked examples" data-title="Example 2: binomial" data-kind="Worked example"><div class="ci"><div class="ch"><span class="sec">Worked examples</span><span class="kind">Worked example</span></div>
-<h2>Example 2 · At least, and find \(n\)</h2>
+<div class="note link"><b>Check</b>Not binomial (different \(p\)'s), but \(\mathrm{E}(X) = \frac{1}{2} + \frac{1}{3} + \frac{1}{4} = \frac{13}{12}\) ✓</div></div></section><section class="card" data-id="we2" data-group="Worked examples" data-title="Binomial" data-kind="Worked example"><div class="ci"><div class="ch"><span class="sec">Worked example 2</span><span class="kind">Worked example</span></div>
+<h2>At least, and find \(n\)</h2>
 <p><b>Q:</b> 8% of bulbs are faulty, independently. (a) In a box of 15, find P(at least 2 faulty). (b) Find the smallest \(n\) so that P(at least one faulty in \(n\)) > 0.95.</p>
 <ol class="steps">
 <li><span class="tag">B1</span> \(X\) = number faulty in 15; \(X \sim \mathrm{B}(15, 0.08)\)</li>
@@ -328,15 +329,15 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 <li><span class="tag">M1</span> \(n > \dfrac{\ln 0.05}{\ln 0.92} = 35.9\)</li>
 <li><span class="tag">A1</span> \(n = 36\)</li>
 </ol>
-<div class="note trap"><b>Inequality flip</b>Dividing by \(\ln 0.92 < 0\) flips the sign. Trial-and-improvement is fine too: \(0.92^{35} = 0.0540\), \(0.92^{36} = 0.0497\).</div></div></section><section class="card" data-id="we3" data-group="Worked examples" data-title="Example 3: geometric" data-kind="Worked example"><div class="ci"><div class="ch"><span class="sec">Worked examples</span><span class="kind">Worked example</span></div>
-<h2>Example 3 · First success</h2>
+<div class="note trap"><b>Inequality flip</b>Dividing by \(\ln 0.92 < 0\) flips the sign. Trial-and-improvement is fine too: \(0.92^{35} = 0.0540\), \(0.92^{36} = 0.0497\).</div></div></section><section class="card" data-id="we3" data-group="Worked examples" data-title="Geometric" data-kind="Worked example"><div class="ci"><div class="ch"><span class="sec">Worked example 3</span><span class="kind">Worked example</span></div>
+<h2>First success</h2>
 <p><b>Q:</b> Mei scores a penalty with probability 0.35 each attempt, independently. Find (a) P(first score on her 4th attempt), (b) P(she needs more than 5 attempts), (c) the expected number of attempts to her first score.</p>
 <ol class="steps">
 <li><span class="tag">B1</span> \(X\) = attempts up to first score; \(X \sim \mathrm{Geo}(0.35)\)</li>
 <li><span class="tag">M1</span><span class="tag">A1</span> (a) \(0.65^3 \times 0.35 = 0.0961\)</li>
 <li><span class="tag">M1</span><span class="tag">A1</span> (b) \(P(X > 5) = 0.65^5 = 0.116\)</li>
 <li><span class="tag">B1</span> (c) \(\mathrm{E}(X) = \frac{1}{0.35} = 2.86\)</li>
-</ol></div></section><section class="card" data-id="traps" data-group="Mistakes" data-title="Common mistakes" data-kind="Concept"><div class="ci"><div class="ch"><span class="sec">Mistakes</span><span class="kind">Concept</span></div>
+</ol></div></section><section class="card" data-id="traps" data-group="Exam" data-title="Common mistakes" data-kind="Mistakes"><div class="ci"><div class="ch"><span class="sec">Exam</span><span class="kind">Mistakes</span></div>
 <h2>Where Ch 4 marks are lost</h2>
 <div class="note trap"><b>\(<\) vs \(\le\)</b>"Fewer than 3" is \(X \le 2\). Write the inequality first.</div>
 <div class="note trap"><b>Probabilities don't sum to 1</b>Always check your table.</div>
@@ -344,7 +345,8 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 <div class="note trap"><b>Geometric off by one</b>\(P(X > r) = q^r\); \(P(X \ge r) = q^{r-1}\).</div>
 <div class="note trap"><b>Wrong model</b>Different \(p\) on each trial, or no fixed \(n\), is not binomial.</div>
 <div class="note trap"><b>Rounding \(n\) down</b>"Smallest \(n\)" with \(n > 35.9\) is 36.</div></div></section><section class="card" data-id="pr" data-group="Practice" data-title="Practice questions" data-kind="Practice"><div class="ci"><div class="ch"><span class="sec">Practice</span><span class="kind">Practice</span></div>
-<h2>Practice · Discrete random variables</h2>
+<h2>Practice questions · Discrete random variables</h2>
+<button class="btn" type="button" data-revealall>Reveal all answers</button>
 <div class="pq"><div class="qh"><span>Q1 · Unknowns</span><span class="mk">[4]</span></div>
 <p class="qt">\(X\) takes values 1, 2, 3, 4 with probabilities 0.1, \(p\), \(q\), 0.3. \(\mathrm{E}(X) = 2.8\). Find \(p\), \(q\) and \(\mathrm{Var}(X)\).</p>
 <div class="ans"><b>Answer</b>\(p + q = 0.6\), \(2p + 3q = 1.5\) → \(p = q = 0.3\). \(\mathrm{Var}(X) = 8.8 - 2.8^2 = 0.96\).</div></div>
@@ -359,7 +361,7 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 <div class="ans"><b>Answer</b>(a) \(1 - 0.8^4 = 0.590\). (b) \(P(X > 2) = 0.8^2 = 0.64\).</div></div>
 <div class="pq"><div class="qh"><span>Q5 · Find n</span><span class="mk">[3]</span></div>
 <p class="qt">Each seed germinates with probability 0.15, independently. Find the least number of seeds needed for P(at least one germinates) > 0.9.</p>
-<div class="ans"><b>Answer</b>\(0.85^n < 0.1\) → \(n > \frac{\ln 0.1}{\ln 0.85} = 14.2\) → \(n = 15\).</div></div></div></section><section class="card" data-id="sheet" data-group="Summary" data-title="Formula card" data-kind="Summary"><div class="ci"><div class="ch"><span class="sec">Summary</span><span class="kind">Summary</span></div>
+<div class="ans"><b>Answer</b>\(0.85^n < 0.1\) → \(n > \frac{\ln 0.1}{\ln 0.85} = 14.2\) → \(n = 15\).</div></div></div></section><section class="card" data-id="sheet" data-group="Summary" data-title="Summary card" data-kind="Summary"><div class="ci"><div class="ch"><span class="sec">Summary</span><span class="kind">Summary</span></div>
 <h2>Everything on one card</h2>
 <div class="tw"><table>
 <tr><th>Model</th><th>P(X = r)</th><th>E(X)</th><th>Var(X)</th></tr>
@@ -395,13 +397,14 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
   </div></div>
 </div>
 <div class="sheet" id="qSheet" hidden>
-  <header class="top"><div class="ttl"><b>DRV quiz</b><small>Pick an answer to see the explanation</small></div>
+  <header class="top"><div class="ttl"><b>Topic quiz</b><small>Pick an answer to see the explanation</small></div>
   <button class="ib" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
   <div class="sbody"><div class="in">
     <div class="score"><span>Score <span class="num" id="qScore"></span></span><button class="btn" id="qReset" type="button">Reset</button></div>
     <div id="qList"></div>
   </div></div>
 </div>
+
 
 <div class="sheet" id="noteSheet" hidden>
   <header class="top">
